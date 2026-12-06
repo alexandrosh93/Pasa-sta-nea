@@ -737,7 +737,7 @@ def scoreboard_card(sb):
     h, a = sb["score"]
     sf = font(F_BLACK_I, 250)
     d.text((ox + CWd / 2 - 105, cy + 8), str(h), font=sf, fill=WHITE, anchor="mm", stroke_width=4, stroke_fill=INK)
-    d.text((ox + CWd / 2 + 115, cy + 8), str(a), font=sf, fill=YELLOW, anchor="mm", stroke_width=4, stroke_fill=INK)
+    d.text((ox + CWd / 2 + 115, cy + 8), str(a), font=sf, fill=WHITE, anchor="mm", stroke_width=4, stroke_fill=INK)
     d.rounded_rectangle((ox + CWd / 2 - 18, cy + 2, ox + CWd / 2 + 26, cy + 20), 8, fill=(150, 170, 180, 255))
     if sb.get("sub"):
         d.text((ox + CWd / 2, oy + CHt - 38), sb["sub"], font=font(F_XB_I, 34), fill=(200, 215, 222), anchor="mm", stroke_width=2, stroke_fill=INK)

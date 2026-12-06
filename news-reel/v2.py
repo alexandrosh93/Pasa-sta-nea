@@ -252,7 +252,7 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
             d.text((cx, 20 + 154), sb[side], font=nf, fill=B.WHITE, anchor="mm", stroke_width=3, stroke_fill=B.INK)
         hs, as_ = sb["score"]; sf = font(B.F_BLACK_I, 128); mid = 20 + width / 2
         d.text((mid - 72, 20 + 88), str(hs), font=sf, fill=B.WHITE, anchor="mm", stroke_width=4, stroke_fill=B.INK)
-        d.text((mid + 80, 20 + 88), str(as_), font=sf, fill=B.YELLOW, anchor="mm", stroke_width=4, stroke_fill=B.INK)
+        d.text((mid + 80, 20 + 88), str(as_), font=sf, fill=B.WHITE, anchor="mm", stroke_width=4, stroke_fill=B.INK)
         d.rounded_rectangle((mid - 14, 20 + 92, mid + 18, 20 + 106), 6, fill=(170, 190, 200, 255))
         if sb.get("sub"):
             d.text((mid, 20 + 203), sb["sub"], font=font(B.F_XB_I, 31), fill=(210, 222, 228), anchor="mm", stroke_width=2, stroke_fill=B.INK)
