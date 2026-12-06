@@ -85,6 +85,9 @@ Reels (9:16) με τα νέα του κυπριακού ποδοσφαίρου �
   των λέξεων. Ο ήχος μένει φυσικός: χωρίς συμπίεση και κόψιμο παύσεων, μόνο ένταση στα -14 LUFS (`elevenlabs_loudness`).
   Μοντέλο/ρυθμίσεις ίδια με του site: `elevenlabs_model`, `elevenlabs_settings` (stability, similarity_boost, style,
   use_speaker_boost, speed). Στο Starter επιτρέπεται μόνο mp3 128kbps (`elevenlabs_format`).
+- **Plan B (απόφαση χρήστη 6/12): δωρεάν κλώνος της φωνής του με Chatterbox** (`local_voice.py`, οδηγίες μέσα στο αρχείο).
+  Μόνο αν δεν δουλεύει το ElevenLabs. Ακούγεται πιο «μηχανικά» και κάνει λάθη σε ονόματα, άρα ελέγχουμε με Whisper.
+  Η ηχογράφηση του χρήστη δεν μπαίνει στο git· τη ζητάμε ξανά.
 - Εφεδρική φωνή:
 - Azure AI Speech (επίσημο, δωρεάν F0), resource `kouponaki-tts`, region `northeurope`, φωνή **el-GR-NestorasNeural**, rate **+8%**.
   Το κλειδί το βάζει ο proxy του cloud environment (Default). Αν πέσει το Azure, το build γυρίζει σε edge-tts.
