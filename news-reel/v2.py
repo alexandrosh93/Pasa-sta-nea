@@ -13,7 +13,7 @@ What changes against the original renderer in build.py:
 - Clean end card (numbered headlines) under the follow pop-up; cover image for the profile grid.
 """
 import math, os, re, subprocess
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
+from PIL import ImageChops, Image, ImageDraw, ImageEnhance, ImageFilter
 
 HEAD_Y, PHB, CAP_Y, TR = 222, 1628, 1548, 0.32     # PHB: photo bottom; CAP_Y: captions (TikTok shows down to ≈1740)
 MX, RX = 76, 1004                                  # side margins: tall phones crop ≈55px off each side
@@ -232,6 +232,9 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
         d.rounded_rectangle((20, 20, 36, 20 + h), 8, fill=col + (255,))
         d.rounded_rectangle((64, 44, 64 + nw, 44 + 50), 25, fill=col + (255,))
         d.text((64 + nw / 2, 44 + 26), q["who"], font=nf, fill=B.INK if sum(col) > 380 else B.WHITE, anchor="mm")
+        qm = Image.new("RGBA", im.size, (0, 0, 0, 0))                   # big quotation mark, top right
+        ImageDraw.Draw(qm).text((20 + width - 30, 8), "\u201d", font=font(B.F_BLACK_I, 190), fill=col + (110,), anchor="ra")
+        im.alpha_composite(qm)
         y = 44 + 50 + 14
         for ln in lines:
             d.text((64, y), ln, font=tf, fill=B.WHITE, stroke_width=3, stroke_fill=B.INK); y += lh
@@ -259,21 +262,45 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
         return im
 
     # ---------------------------------------------------------------- stat badge
-    def stat_card(value, label):
-        f = font(B.F_BLACK_I, 118)
-        m = ImageDraw.Draw(Image.new("L", (1, 1)))
-        lf = font(B.F_XB_I, 32)
-        w = int(max(m.textlength(value, font=f), m.textlength(label, font=lf))) + 70
-        h = 200
-        im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0))
+    def stat_card(value, label, logo=None):
+        """Broadcast-style pop-up: dark skewed glass panel, green edge, big white number with a green glow,
+        label on a green strip underneath, optional club crest next to the number."""
+        f, lf = font(B.F_BLACK_I, 136), font(B.F_XB_I, 34)
+        vw, lw = _m.textlength(value, font=f), _m.textlength(label, font=lf)
+        cr = B.crest_img(logo, 112) if logo else None
+        cw = cr.width + 26 if cr else 0
+        sk, h = 30, 236
+        w = int(max(vw + cw + 110, lw + 120, 300))
+        P = 34; im = Image.new("RGBA", (w + 2 * P, h + 2 * P), (0, 0, 0, 0))
+        poly = lambda x0, y0, x1, y1, k: [(x0 + k, y0), (x1, y0), (x1 - k, y1), (x0, y1)]
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle((20, 30, 20 + w, 30 + h), 30, fill=(0, 0, 0, 160))
-        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+        ImageDraw.Draw(sh).polygon(poly(P, P + 12, P + w, P + h + 12, sk), fill=(0, 0, 0, 170))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle((20, 20, 20 + w, 20 + h), 30, fill=(8, 22, 28, 240), outline=B.GREEN + (255,), width=5)
-        d.text((20 + w / 2, 20 + 82), value, font=f, fill=B.YELLOW, anchor="mm")
-        d.text((20 + w / 2, 20 + 162), label, font=lf, fill=B.WHITE, anchor="mm")
+        d.polygon(poly(P, P, P + w, P + h, sk), fill=(8, 22, 28, 238))
+        d.polygon(poly(P, P, P + 16, P + h, sk), fill=B.GREEN + (255,))                  # green edge
+        d.line([(P + sk + 18, P + 2), (P + w - 4, P + 2)], fill=(255, 255, 255, 70), width=3)   # top light
+        sy = P + h - 66                                                                    # label strip
+        d.polygon(poly(P + 30, sy, P + w - 22, sy + 50, 9), fill=B.GREEN + (255,))
+        d.text((P + 30 + (w - 52) / 2, sy + 26), label, font=lf, fill=B.INK, anchor="mm")
+        cx = P + 14 + (w - 14) / 2 + cw / 2; cy = P + 86
+        if cr: im.alpha_composite(cr, (int(cx - vw / 2 - cw), int(cy - cr.height / 2)))
+        g = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(g).text((cx, cy), value, font=f, fill=B.GREEN + (200,), anchor="mm")
+        im.alpha_composite(g.filter(ImageFilter.GaussianBlur(11)))
+        ImageDraw.Draw(im).text((cx, cy), value, font=f, fill=B.WHITE, anchor="mm", stroke_width=3, stroke_fill=B.INK)
         return im
+
+    def shine(card, u):
+        """Light sweep across a pop-up card (u: 0..1)."""
+        if not 0 < u < 1: return card
+        band = Image.new("L", card.size, 0); bd = ImageDraw.Draw(band)
+        x = -160 + u * (card.width + 320)
+        bd.polygon([(x, 0), (x + 70, 0), (x + 10, card.height), (x - 60, card.height)], fill=95)
+        band = band.filter(ImageFilter.GaussianBlur(14))
+        band = ImageChops.multiply(band, card.getchannel("A"))
+        out = card.copy(); out.alpha_composite(Image.merge("RGBA", (band.point(lambda v: 255),) * 3 + (band,)))
+        return out
 
     # ---------------------------------------------------------------- captions
     cap_cache = {}
@@ -356,8 +383,8 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
         if m and m.group(1).replace(".", "").isdigit() and ":" not in st["value"] and st.get("count", True):   # no count-up for times (22:00)
             n, suf, dots = int(m.group(1).replace(".", "")), m.group(2), "." in m.group(1)
             vals = sorted(set(int(round(n * i / 24)) for i in range(25)))        # at most 25 steps for big numbers
-            return [stat_card((f"{v:,}".replace(",", ".") if dots else str(v)) + suf, st["label"]) for v in vals]
-        return [stat_card(st["value"], st["label"])]
+            return [stat_card((f"{v:,}".replace(",", ".") if dots else str(v)) + suf, st["label"], st.get("logo")) for v in vals]
+        return [stat_card(st["value"], st["label"], st.get("logo"))]
 
     def story_frame(P, t, dur, tg, bu="t"):
         img = canvas0.copy()
@@ -389,14 +416,19 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
             u = t - st["t"]
             fr = P["stat_fr"]
             card = fr[min(len(fr) - 1, int(len(fr) * _clamp(u / 0.55)))] if len(fr) > 1 else fr[0]
-            a = 1 - _clamp((u - st.get("hold", 3.0) + 0.3) / 0.3)
-            cx = (MX - 24 + card.width / 2) if st.get("side") == "left" else (925 - card.width / 2)   # keep faces clear
-            B.place(img, card, cx, PY + 150, 0.6 + 0.4 * B.ease_out_back(u / 0.35, 2.2), a)
+            hold = st.get("hold", 3.0); left = st.get("side") == "left"
+            out = _clamp((u - hold + 0.32) / 0.32)
+            a = min(1.0, u / 0.1) * (1 - out)
+            cx = (MX - 40 + card.width / 2) if left else (W - MX + 40 - card.width / 2)   # keep faces clear
+            dx = (1 - B.ease_out_back(u / 0.42, 1.8)) * (card.width * 0.9) + B.ease(out) * card.width * 0.5
+            card = shine(card, (u - 0.45) / 0.5)
+            B.place(img, card, cx - dx if left else cx + dx, PY + 160, 1.0, a)
         qt = P.get("quote")
         if qt and qt["t"] <= t < qt["t"] + qt["hold"]:
             u = t - qt["t"]; c = qt["card"]
             a = 1 - _clamp((u - qt["hold"] + 0.3) / 0.3)
-            B.place(img, c, c.width / 2 + MX - 30, PY + 30 + c.height / 2, 0.88 + 0.12 * B.ease_out_back(u / 0.4, 2.0), min(1.0, u / 0.12) * a)
+            dx = (1 - B.ease_out_back(u / 0.45, 1.6)) * c.width * 0.8
+            B.place(img, shine(c, (u - 0.5) / 0.55), c.width / 2 + MX - 30 - dx, PY + 30 + c.height / 2, 1.0, min(1.0, u / 0.12) * a)
         return img
 
     def next_chip(text):

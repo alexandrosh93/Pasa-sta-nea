@@ -1034,6 +1034,9 @@ def lint_voice(cfg, pron):
             if len(words) > 18: warn(f"μεγάλη πρόταση ({len(words)} λέξεις): «{snt.strip()[:40]}…»")
             if snt.count(",") >= 3: warn(f"πολλά κόμματα σε μία πρόταση: «{snt.strip()[:40]}…»")
             if 0 < len(words) <= 2 and not snt.strip().endswith("!"): warn(f"πολύ κοφτή πρόταση: «{snt.strip()}»")
+        ORD = r"(?:δέκατο|εικοστό|τριακοστό|τεσσαρακοστό|πεντηκοστό|εξηκοστό|εβδομηκοστό|ογδοηκοστό|ενενηκοστό)"
+        for mm in re.finditer(ORD + r"(?: (?:πρώτο|δεύτερο|τρίτο|τέταρτο|πέμπτο|έκτο|έβδομο|όγδοο|ένατο))?", v):
+            if not v[mm.end():].startswith(" λεπτ"): warn(f"λεπτό αγώνα χωρίς «λεπτό»: «{mm.group(0)}» → «{mm.group(0)} λεπτό»")
     hook = cfg.get("hook", {}).get("voice", "")
     if hook and len(hook.split()) > 14: out.append("[hook] πάνω από 14 λέξεις: το hook πρέπει να «χτυπάει» στα 2-3 δευτερόλεπτα")
     return out
