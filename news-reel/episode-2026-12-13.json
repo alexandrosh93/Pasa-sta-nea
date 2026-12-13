@@ -1,0 +1,239 @@
+{
+  "layout": "stadium",
+  "date": "2026-12-13",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "14η ΑΓΩΝΙΣΤΙΚΗ   /   ΚΥΡΙΑΚΗ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/g13/stands.jpg",
+    "venue": "ΚΥΡΙΑΚΗ 13/12   /   ΑΝΤΩΝΗΣ ΠΑΠΑΔΟΠΟΥΛΟΣ",
+    "time": "ΤΕΛΙΚΟ",
+    "teams": [
+      {
+        "name": "ΑΝΟΡΘΩΣΗ",
+        "badge": "crests/anorthosi.png",
+        "color": "#2456d6"
+      },
+      {
+        "name": "ΑΕΛ",
+        "badge": "crests/ael.png",
+        "color": "#ffcc00"
+      }
+    ],
+    "music": false,
+    "effects": 0.45
+  },
+  "hook": {
+    "tag": "ΑΝΟΡΘΩΣΗ  1 – 0  ΑΕΛ",
+    "headline": [
+      "ΔΥΟ ΚΟΚΚΙΝΕΣ,",
+      "[ΕΝΑ ΦΑΟΥΛ!]"
+    ],
+    "image": "photos/g13/martins.jpg",
+    "matte": "photos/g13/martins-matte.png",
+    "focus": [
+      0.62,
+      0.27
+    ],
+    "portrait_width": 1700,
+    "background_text": "1–0",
+    "colors": [
+      "#2456d6",
+      "#ffcc00"
+    ],
+    "voice": "Δύο κόκκινες κι ένα φάουλ! Η ΑΕΛ φεύγει με παράπονα!",
+    "punch_at": "παράπονα"
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΑΝΟΡΘΩΣΗ – ΑΕΛ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "29'  /  ΣΖΟΚΕ",
+      "headline": [
+        "ΑΠΕΥΘΕΙΑΣ",
+        "[ΚΟΚΚΙΝΗ]"
+      ],
+      "image": "photos/g13/szoke-red.jpg",
+      "voice": "Στο εικοστό ένατο λεπτό, ο Σζόκε είδε απευθείας κόκκινη. Στο εξηκοστό πρώτο λεπτό έφυγε κι ο Γκόμες. Με εννέα η ΑΕΛ, ο Ράφα Λόπες έστειλε το φάουλ στα δίχτυα!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g13/szoke-red.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "29'  /  ΣΖΟΚΕ",
+          "headline": [
+            "ΑΠΕΥΘΕΙΑΣ",
+            "[ΚΟΚΚΙΝΗ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Στο εξηκοστό",
+          "image": "photos/g13/gomes-red.jpg",
+          "focus": [
+            0.42,
+            0.5
+          ],
+          "tag": "61'  /  ΓΚΟΜΕΣ",
+          "headline": [
+            "ΜΕ ΕΝΝΙΑ",
+            "[Η ΑΕΛ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "ο Ράφα Λόπες",
+          "image": "photos/g13/anorthosi-goal.jpg",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "tag": "ΠΑΠ   /   ΤΕΛΙΚΟ",
+          "headline": [
+            "ΑΝΟΡΘΩΣΗ",
+            "[ΑΕΛ]"
+          ],
+          "panel": "result",
+          "score": [
+            1,
+            0
+          ],
+          "sub": "ΛΟΠΕΣ 64'   /   ΦΑΟΥΛ",
+          "teams": [
+            {
+              "name": "ΑΝΟΡΘΩΣΗ",
+              "badge": "crests/anorthosi.png",
+              "color": "#2456d6"
+            },
+            {
+              "name": "ΑΕΛ",
+              "badge": "crests/ael.png",
+              "color": "#ffcc00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΟΥΓΚΟ ΜΑΡΤΙΝΣ",
+      "headline": [
+        "«ΟΧΙ ΤΗΝ",
+        "[ΠΡΩΤΗ ΚΟΚΚΙΝΗ]»"
+      ],
+      "image": "photos/g13/martins.jpg",
+      "voice": "Ο Ούγκο Μαρτίνς δέχεται τη δεύτερη κόκκινη, όχι όμως την πρώτη. Το ποδόσφαιρο έχει επαφές, είπε. Όποιος δεν τις θέλει, ας πάει για τένις!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g13/martins.jpg",
+          "focus": [
+            0.62,
+            0.3
+          ],
+          "tag": "ΟΥΓΚΟ ΜΑΡΤΙΝΣ",
+          "headline": [
+            "«ΟΧΙ ΤΗΝ",
+            "[ΠΡΩΤΗ ΚΟΚΚΙΝΗ]»"
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "Όποιος",
+          "image": "photos/g13/szoke-red.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΜΑΡΤΙΝΣ   /   ΑΕΛ",
+          "headline": [
+            "«ΠΗΓΑΙΝΕ",
+            "[ΓΙΑ ΤΕΝΙΣ»]"
+          ],
+          "panel": "wide"
+        }
+      ]
+    },
+    {
+      "tag": "ΑΕΛ  /  ΜΕ ΕΝΝΙΑ",
+      "headline": [
+        "ΔΕΝ ΤΑ",
+        "[ΠΑΡΑΤΗΣΕ]"
+      ],
+      "image": "photos/g13/ael-kapino.jpg",
+      "voice": "Κι όμως, με εννέα παίκτες η ΑΕΛ δεν τα παράτησε. Ο Σινγκ βρήκε δοκάρι στο ογδοηκοστό όγδοο λεπτό, κι ο Καπίνο έπιασε ξανά πολλά. Η ΑΕΛ μένει στους είκοσι έξι βαθμούς.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g13/ael-kapino.jpg",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "tag": "ΑΕΛ  /  ΜΕ ΕΝΝΙΑ",
+          "headline": [
+            "ΔΕΝ ΤΑ",
+            "[ΠΑΡΑΤΗΣΕ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "Ο Σινγκ",
+          "image": "photos/g13/ael-pitch.jpg",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "tag": "88'  /  ΑΕΛ",
+          "headline": [
+            "ΔΟΚΑΡΙ",
+            "[ΣΤΟ ΦΙΝΑΛΕ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Η ΑΕΛ μένει",
+          "image": "photos/g13/martins.jpg",
+          "focus": [
+            0.62,
+            0.3
+          ],
+          "tag": "ΑΕΛ  /  ΒΑΘΜΟΛΟΓΙΑ",
+          "headline": [
+            "26 ΒΑΘΜΟΙ",
+            "[5η ΘΕΣΗ]"
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Πες μας στα σχόλια αν ήταν κόκκινη η πρώτη! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}
