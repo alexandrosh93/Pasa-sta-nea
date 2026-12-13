@@ -1,0 +1,356 @@
+{
+  "_example": "Ιστορικό δείγμα, Δεκέμβριος 2026. Αντικατάστησε όλα τα στοιχεία και τις εικόνες για νέο επεισόδιο.",
+  "layout": "stadium",
+  "date": "2026-12-12",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "14η ΑΓΩΝΙΣΤΙΚΗ   /   ΣΑΒΒΑΤΟ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/night12/fans.jpg",
+    "venue": "ΚΥΡΙΑΚΗ  13/12    /    ΑΛΦΑΜΕΓΑ",
+    "time": "19:00",
+    "teams": [
+      {
+        "name": "ΑΕΚ",
+        "badge": "photos/night12/aek.png",
+        "color": "#00a876"
+      },
+      {
+        "name": "ΑΠΟΕΛ",
+        "badge": "photos/night12/apoel.png",
+        "color": "#165cfa"
+      }
+    ],
+    "next": [
+      {
+        "name": "ΑΠΟΛΛΩΝ",
+        "badge": "photos/night12/lim-home.png",
+        "color": "#2578e9"
+      },
+      {
+        "name": "ΑΡΗΣ",
+        "badge": "photos/night12/lim-away.png",
+        "color": "#13ac62"
+      }
+    ],
+    "music": false,
+    "effects": 0.43
+  },
+  "hook": {
+    "tag": "ΑΠΟΕΛ  1 – 0  ΑΕΚ",
+    "headline": [
+      "ΔΥΟ ΣΤΗΝ ΚΟΡΥΦΗ",
+      "ΑΥΡΙΟ ΙΣΩΣ ΤΡΕΙΣ!"
+    ],
+    "image": "photos/night12/embrace.webp",
+    "matte": "photos/night12/embrace-matte.png",
+    "focus": [
+      0.503,
+      0.201
+    ],
+    "portrait_width": 1700,
+    "voice": "Δύο στην κορυφή! Αύριο μπορεί να γίνουν τρεις!",
+    "punch_at": "Αύριο",
+    "background_text": "1–0",
+    "colors": [
+      "#245ff9",
+      "#d46305"
+    ]
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΑΠΟΤΕΛΕΣΜΑΤΑ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "ΑΠΟΕΛ  /  ΑΛΛΑΓΗ",
+      "headline": [
+        "ΣΤΟ ΜΑΤΣ",
+        "[Ο ΓΕΩΡΓΙΟΥ]"
+      ],
+      "image": "photos/night12/bench.webp",
+      "voice": "Ο Γεωργίου μπαίνει στο ματς. Με την πρώτη του επαφή βγάζει τον Λημνιό τετ α τετ. Πλασέ και το ΓΣΠ στο πόδι! Κι οι δύο ήρθαν από τον πάγκο!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/night12/bench.webp",
+          "tag": "ΑΠΟΕΛ  /  ΑΛΛΑΓΗ",
+          "headline": [
+            "ΣΤΟ ΜΑΤΣ",
+            "[Ο ΓΕΩΡΓΙΟΥ]"
+          ],
+          "focus": [
+            0.53,
+            0.39
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/tifo.jpg",
+          "tag": "ΣΤΑΥΡΟΣ ΓΕΩΡΓΙΟΥ",
+          "headline": [
+            "ΜΙΑ ΕΠΑΦΗ",
+            "[ΜΙΑ ΑΣΙΣΤ]"
+          ],
+          "focus": [
+            0.49,
+            0.47
+          ],
+          "panel": "through",
+          "at": "Με την πρώτη",
+          "players": [
+            "ΓΕΩΡΓΙΟΥ",
+            "ΛΗΜΝΙΟΣ"
+          ],
+          "change_at": "βγάζει"
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/limnios.jpg",
+          "tag": "ΔΗΜΗΤΡΗΣ ΛΗΜΝΙΟΣ",
+          "headline": [
+            "ΓΚΟΛ",
+            "[ΣΤΟ ΓΣΠ!]"
+          ],
+          "focus": [
+            0.33,
+            0.435
+          ],
+          "at": "Πλασέ"
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/both.webp",
+          "tag": "ΓΕΩΡΓΙΟΥ   /   ΛΗΜΝΙΟΣ",
+          "headline": [
+            "ΚΑΙ ΟΙ ΔΥΟ",
+            "[ΑΠΟ ΤΟΝ ΠΑΓΚΟ]"
+          ],
+          "focus": [
+            0.428,
+            0.39
+          ],
+          "at": "Κι οι δύο",
+          "panel": "wide"
+        }
+      ]
+    },
+    {
+      "tag": "ΓΣΠ   /   ΤΕΛΙΚΟ",
+      "headline": [
+        "ΑΠΟΕΛ",
+        "[ΑΕΚ]"
+      ],
+      "image": "photos/night12/winner.jpg",
+      "voice": "Ο ΑΠΟΕΛ κέρδισε την ΑΕΚ ένα μηδέν. Έκανε το επτά στα επτά στην έδρα του και την έπιασε στους τριάντα βαθμούς!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/night12/winner.jpg",
+          "tag": "ΓΣΠ   /   ΤΕΛΙΚΟ",
+          "headline": [
+            "ΑΠΟΕΛ",
+            "[ΑΕΚ]"
+          ],
+          "focus": [
+            0.521,
+            0.47
+          ],
+          "panel": "result",
+          "score": [
+            1,
+            0
+          ],
+          "sub": "ΛΗΜΝΙΟΣ   /   ΓΚΟΛ",
+          "teams": [
+            {
+              "name": "ΑΠΟΕΛ",
+              "badge": "photos/night12/apoel.png",
+              "color": "#165cfa"
+            },
+            {
+              "name": "ΑΕΚ",
+              "badge": "photos/night12/aek.png",
+              "color": "#00a876"
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/fans.jpg",
+          "tag": "ΑΠΟΕΛ  /  ΠΡΩΤΑΘΛΗΜΑ",
+          "headline": [
+            "7 ΣΤΑ 7",
+            "[ΝΙΚΕΣ ΕΝΤΟΣ ΕΔΡΑΣ]"
+          ],
+          "focus": [
+            0.49,
+            0.52
+          ],
+          "panel": "streak",
+          "at": "Έκανε",
+          "count": 7,
+          "detail": "ΝΙΚΕΣ ΕΝΤΟΣ ΕΔΡΑΣ"
+        },
+        {
+          "at": "και την έπιασε",
+          "type": "table",
+          "title": "ΣΤΗΝ ΚΟΡΥΦΗ",
+          "image": "photos/night12/fans.jpg",
+          "points": [
+            30,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΠΕΡΙΣΤΕΡΩΝΑ",
+      "headline": [
+        "ΚΕΦΑΛΙΑ",
+        "[ΤΟΥ ΚΙΑΚΟΥ]"
+      ],
+      "image": "photos/night12/kiakos.jpg",
+      "voice": "Στην Περιστερώνα, ο Κιάκος με κεφαλιά χάρισε στην Κρασάβα το διπλό. Την έβγαλε κι από την τελευταία θέση!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/night12/kiakos.jpg",
+          "tag": "ΠΕΡΙΣΤΕΡΩΝΑ",
+          "headline": [
+            "ΚΕΦΑΛΙΑ",
+            "[ΤΟΥ ΚΙΑΚΟΥ]"
+          ],
+          "focus": [
+            0.463,
+            0.42
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/away.webp",
+          "tag": "ΠΕΡΙΣΤΕΡΩΝΑ  /  ΤΕΛΙΚΟ",
+          "headline": [
+            "ΟΜΟΝΟΙΑ 29Μ",
+            "[ΚΡΑΣΑΒΑ ΕΝΥ]"
+          ],
+          "focus": [
+            0.538,
+            0.46
+          ],
+          "panel": "result",
+          "score": [
+            0,
+            1
+          ],
+          "sub": "ΚΙΑΚΟΣ   /   ΓΚΟΛ",
+          "at": "χάρισε",
+          "teams": [
+            {
+              "name": "ΟΜΟΝΟΙΑ 29Μ",
+              "color": "#0f864a"
+            },
+            {
+              "name": "ΚΡΑΣΑΒΑ ΕΝΥ",
+              "color": "#ffc025"
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/night12/away2.webp",
+          "tag": "ΚΡΑΣΑΒΑ ΕΝΥ",
+          "headline": [
+            "8 ΒΑΘΜΟΙ",
+            "[ΕΦΥΓΕ ΑΠΟ ΤΗΝ ΤΕΛΕΥΤΑΙΑ ΘΕΣΗ]"
+          ],
+          "focus": [
+            0.47,
+            0.46
+          ],
+          "at": "Την έβγαλε"
+        }
+      ]
+    },
+    {
+      "tag": "ΠΡΩΤΑΘΛΗΜΑ",
+      "headline": [
+        "ΑΕΚ, ΑΠΟΕΛ",
+        "[ΚΑΙ ΑΡΗΣ;]"
+      ],
+      "image": "photos/night12/lim-aris-run.jpg",
+      "voice": "Πίσω στην κορυφή! Αν ο Άρης κερδίσει αύριο τον Απόλλωνα, φτάνει κι αυτός τους τριάντα!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/night12/lim-aris-run.jpg",
+          "tag": "ΠΡΩΤΑΘΛΗΜΑ",
+          "headline": [
+            "ΑΕΚ, ΑΠΟΕΛ",
+            "[ΚΑΙ ΑΡΗΣ;]"
+          ],
+          "focus": [
+            0.39,
+            0.62
+          ],
+          "panel": "scenario",
+          "change_at": "Αν ο Άρης",
+          "before": {
+            "tag": "ΜΕΤΑ ΤΑ ΜΑΤΣ ΤΟΥ ΣΑΒΒΑΤΟΥ",
+            "title": "ΣΤΗΝ ΚΟΡΥΦΗ",
+            "sub": "ΒΑΘΜΟΙ ΠΡΩΤΑΘΛΗΜΑΤΟΣ"
+          },
+          "after": {
+            "tag": "ΣΕΝΑΡΙΟ  /  ΚΥΡΙΑΚΗ 13.12",
+            "title": "ΜΕ ΝΙΚΗ ΤΟΥ ΑΡΗ",
+            "sub": "ΤΡΙΠΛΗ ΙΣΟΒΑΘΜΙΑ"
+          },
+          "rows": [
+            {
+              "name": "ΑΕΚ",
+              "badge": "photos/night12/aek.png",
+              "color": "#00a876",
+              "points": 30
+            },
+            {
+              "name": "ΑΠΟΕΛ",
+              "badge": "photos/night12/apoel.png",
+              "color": "#165cfa",
+              "points": 30
+            },
+            {
+              "name": "ΑΡΗΣ",
+              "badge": "photos/night12/lim-away.png",
+              "color": "#13ac62",
+              "points": 27,
+              "if_points": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Γράψε μας πρόβλεψη! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}

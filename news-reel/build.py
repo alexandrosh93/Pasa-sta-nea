@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a vertical (9:16) "ΠΑΣΑ στα ΝΕΑ" news reel with Greek voiceover.
 
-Usage: python3 build.py [script.json] [output.mp4]
+Usage: python3 build.py [script.json] [output.mp4] [--layout classic|v2|stadium]
 
 Voice ("engine" in script.json):
   azure    - official Azure AI Speech REST API (free F0 tier). The key is injected by the
@@ -254,9 +254,9 @@ def _el_words(chars, st, en):
             cur.append((ch, s0, e0))
     return words
 
-def elevenlabs_one_take(texts, cfg, tmp):
+def elevenlabs_one_take(texts, cfg, tmp, *, continuous=False):
     """The whole reel in ONE ElevenLabs request (exactly like pasting the script on the site), then cut
-    into the slide segments with the word timestamps. Returns [(wav_path, words)] per segment."""
+    into slides, or return (samples, sample_rate, words) untouched for the Stadium timeline."""
     import base64, ssl, urllib.request, urllib.error
     import numpy as np, wave as wv
     vid = cfg.get("elevenlabs_voice")
@@ -270,7 +270,9 @@ def elevenlabs_one_take(texts, cfg, tmp):
     use_cache = cfg.get("elevenlabs_cache", True)
     d = None
     if use_cache and os.path.exists(cpath):
-        d = json.load(open(cpath, encoding="utf-8")); print("   ElevenLabs: ίδια λήψη από την cache (0 credits)")
+        with open(cpath, encoding="utf-8") as cached:
+            d = json.load(cached)
+        print("   ElevenLabs: ίδια λήψη από την cache (0 credits)")
     if d is None:
         req = urllib.request.Request(
             f"https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format={fmt}",
@@ -285,8 +287,12 @@ def elevenlabs_one_take(texts, cfg, tmp):
         except Exception as e:
             raise VoiceEngineError(f"ElevenLabs: {e}")
         if use_cache:
-            os.makedirs(os.path.dirname(cpath), exist_ok=True); json.dump(d, open(cpath, "w", encoding="utf-8"))
-    mp3 = os.path.join(tmp, "el_full.mp3"); open(mp3, "wb").write(base64.b64decode(d["audio_base64"]))
+            os.makedirs(os.path.dirname(cpath), exist_ok=True)
+            with open(cpath, "w", encoding="utf-8") as cached:
+                json.dump(d, cached)
+    mp3 = os.path.join(tmp, "el_full.mp3")
+    with open(mp3, "wb") as audio_file:
+        audio_file.write(base64.b64decode(d["audio_base64"]))
     raw = os.path.join(tmp, "el_full.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "44100", "-ac", "1", raw], check=True)
     x, fs = _read_wav(raw)
@@ -318,6 +324,8 @@ def elevenlabs_one_take(texts, cfg, tmp):
     counts = [len([w for w in t.split() if re.search(r"\w", w)]) for t in texts]
     if sum(counts) != len(words):
         raise VoiceEngineError(f"ElevenLabs alignment: {len(words)} words vs {sum(counts)} in the script")
+    if continuous:
+        return x, fs, words
     out, k = [], 0
     for n, c in enumerate(counts):
         seg = words[k:k + c]; k += c
@@ -429,7 +437,8 @@ def load_pronunciations(cfg):
     p = {}
     f = os.path.join(HERE, "pronunciations.json")
     if os.path.exists(f):
-        p.update({k: v for k, v in json.load(open(f, encoding="utf-8")).items() if not k.startswith("_")})
+        with open(f, encoding="utf-8") as lexicon:
+            p.update({k: v for k, v in json.load(lexicon).items() if not k.startswith("_")})
     p.update(cfg.get("pronunciations", {}))
     return p
 
@@ -1211,9 +1220,33 @@ def draw_caption(img, chunk, t):
 
 # ---------------------------------------------------------------- main
 def main():
-    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "script.json")
-    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "reel.mp4")
-    cfg = json.load(open(src, encoding="utf-8"))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("src", nargs="?", default=os.path.join(HERE, "script.json"))
+    parser.add_argument("out", nargs="?", default=os.path.join(HERE, "reel.mp4"))
+    parser.add_argument("--layout", choices=("classic", "v2", "stadium"), help="Override the script layout")
+    parser.add_argument("--take", help="Stadium: existing audio + sibling word timestamps JSON")
+    parser.add_argument("--check", action="store_true", help="Stadium: check offline, no TTS or MP4")
+    parser.add_argument("--proof", metavar="SHEET.jpg", help="Stadium: offline storyboard, no TTS or MP4")
+    args = parser.parse_args()
+    out = args.out
+    with open(args.src, encoding="utf-8") as script:
+        cfg = json.load(script)
+    if args.layout:
+        cfg["layout"] = args.layout
+    if cfg.get("layout") == "stadium":
+        # Stadium imports the shared helpers. Reuse this module when invoked as a script.
+        sys.modules.setdefault("build", sys.modules[__name__])
+        import stadium
+        if args.take:
+            cfg["elevenlabs_take"] = args.take
+        try:
+            stadium.render(cfg, out, check=args.check, proof=args.proof)
+        except (ValueError, TypeError, KeyError, OSError, VoiceEngineError) as error:
+            parser.error(f"Stadium: {error}")
+        return
+    if args.take or args.check or args.proof:
+        parser.error("--take, --check and --proof require a Stadium script")
     rnd = random.Random(7)
     tmp = tempfile.mkdtemp()
 

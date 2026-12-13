@@ -1,0 +1,201 @@
+{
+  "_example": "Ιστορικό δείγμα, Δεκέμβριος 2026. Αντικατάστησε όλα τα στοιχεία και τις εικόνες για νέο επεισόδιο.",
+  "layout": "stadium",
+  "date": "2026-12-12",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "14η ΑΓΩΝΙΣΤΙΚΗ",
+  "stadium": {
+    "backdrop": "photos/derby/crowd.jpg",
+    "venue": "ΓΣΠ   /   ΛΕΥΚΩΣΙΑ",
+    "time": "19:00",
+    "teams": [
+      {
+        "name": "ΑΠΟΕΛ",
+        "badge": "photos/derby/home.png",
+        "color": "#155aff",
+        "image": "photos/derby/apoel.jpg",
+        "matte": "photos/derby/apoel-mask.png",
+        "focus": [
+          0.488,
+          0.114
+        ]
+      },
+      {
+        "name": "ΑΕΚ",
+        "badge": "photos/derby/away.png",
+        "color": "#008956",
+        "image": "photos/derby/aek.jpg",
+        "matte": "photos/derby/aek-mask.png",
+        "focus": [
+          0.513,
+          0.142
+        ]
+      }
+    ],
+    "music": false,
+    "effects": 0.48
+  },
+  "hook": {
+    "tag": "ΝΤΕΡΜΠΙ ΚΟΡΥΦΗΣ",
+    "headline": [
+      "ΔΥΟ ΣΕΡΙ.",
+      "[ΕΝΑ ΣΠΑΕΙ!]"
+    ],
+    "image": "photos/derby/crowd.jpg",
+    "voice": "Δύο σερί! Απόψε το ένα σπάει!",
+    "punch_at": "ένα"
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΝΤΕΡΜΠΙ",
+      "[ΚΟΡΥΦΗΣ]"
+    ],
+    "body": "ΑΠΟΕΛ – ΑΕΚ  •  ΓΣΠ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+      "headline": [
+        "ΑΠΟΕΛ – ΑΕΚ",
+        "[19:00 / ΓΣΠ]"
+      ],
+      "image": "photos/derby/crowd.jpg",
+      "voice": "Στις επτά στο ΓΣΠ, ο ΑΠΟΕΛ υποδέχεται την πρωτοπόρο ΑΕΚ.",
+      "shots": [
+        {
+          "type": "fixture"
+        }
+      ]
+    },
+    {
+      "tag": "ΑΠΟΕΛ",
+      "headline": [
+        "6 ΣΤΑ 6",
+        "[ΕΝΤΟΣ ΕΔΡΑΣ]"
+      ],
+      "image": "photos/derby/apoel.jpg",
+      "voice": "Από την έδρα του ΑΠΟΕΛ δεν πήρε κανείς βαθμό. Έξι στα έξι! Κι ο Μπέλετς κρατά το μηδέν εδώ και τρία ματς.",
+      "shots": [
+        {
+          "type": "poster",
+          "team": 0,
+          "number": "6/6",
+          "title": "ΤΟ ΑΠΟΛΥΤΟ",
+          "detail": "ΝΙΚΕΣ ΕΝΤΟΣ ΕΔΡΑΣ"
+        },
+        {
+          "at": "Κι ο",
+          "type": "photo",
+          "image": "photos/derby/belec.jpg",
+          "focus": [
+            0.475,
+            0.35
+          ],
+          "tag": "ΒΙΝΤ ΜΠΕΛΕΤΣ",
+          "headline": [
+            "3 ΣΕΡΙ ΜΑΤΣ",
+            "[ΜΕ ΚΑΘΑΡΗ ΕΣΤΙΑ]"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΑΕΚ ΛΑΡΝΑΚΑΣ",
+      "headline": [
+        "10 ΑΓΩΝΕΣ",
+        "[ΧΩΡΙΣ ΗΤΤΑ]"
+      ],
+      "image": "photos/derby/aek.jpg",
+      "voice": "Η ΑΕΚ όμως έχει να χάσει από τον Σεπτέμβριο. Δέκα παιχνίδια χωρίς ήττα!",
+      "shots": [
+        {
+          "type": "poster",
+          "team": 1,
+          "number": "10",
+          "title": "ΑΗΤΤΗΤΗ",
+          "detail": "ΑΠΟ ΤΟΝ ΣΕΠΤΕΜΒΡΙΟ"
+        },
+        {
+          "at": "Δέκα",
+          "type": "form",
+          "image": "photos/derby/celebration.jpg",
+          "focus": [
+            0.474,
+            0.36
+          ],
+          "tag": "ΑΕΚ  /  ΤΕΛΕΥΤΑΙΑ 10 ΜΑΤΣ",
+          "stats": [
+            [
+              "7",
+              "ΝΙΚΕΣ"
+            ],
+            [
+              "3",
+              "ΙΣΟΠΑΛΙΕΣ"
+            ],
+            [
+              "0",
+              "ΗΤΤΕΣ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΒΑΘΜΟΛΟΓΙΑ",
+      "headline": [
+        "30 Η ΑΕΚ",
+        "[27 Ο ΑΠΟΕΛ]"
+      ],
+      "image": "photos/derby/huddle.jpg",
+      "voice": "Τρεις βαθμοί τους χωρίζουν. Με νίκη ο ΑΠΟΕΛ πιάνει την ΑΕΚ στους τριάντα. Με διπλό η διαφορά πάει στους έξι!",
+      "shots": [
+        {
+          "type": "table",
+          "title": "ΠΡΙΝ ΤΗ ΣΕΝΤΡΑ",
+          "points": [
+            27,
+            30
+          ]
+        },
+        {
+          "type": "table",
+          "title": "ΜΕ ΑΣΟ",
+          "at": "Με νίκη",
+          "points": [
+            30,
+            30
+          ]
+        },
+        {
+          "type": "table",
+          "title": "ΜΕ ΔΙΠΛΟ",
+          "at": "Με διπλό",
+          "points": [
+            27,
+            33
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Ραντεβού στις επτά! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}

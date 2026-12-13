@@ -3,6 +3,21 @@
 Κάθετο reel (1080x1920, 9:16) για τα νέα του κυπριακού ποδοσφαίρου, με ελληνικό voiceover
 και υπότιτλους συγχρονισμένους λέξη-λέξη.
 
+## Πρόσθετη επιλογή Stadium
+
+Για τη νέα εμφάνιση με την περιστρεφόμενη μπάλα, δες τον [οδηγό Stadium](STADIUM.md) και
+το [skill για Claude Code](../.claude/skills/pasa-stadium/SKILL.md). Κάλεσέ το με
+`/pasa-stadium αποψινά νέα` ή χρησιμοποίησε `"layout": "stadium"` στο JSON του επεισοδίου.
+Τα `classic` και `v2` παραμένουν διαθέσιμα, με την ίδια επιλογή στο `script.json`.
+
+Γρήγορη δοκιμή χωρίς χρέωση με Python 3.10+, Pillow, NumPy και FFmpeg από το `news-reel/`
+
+```bash
+python3 build.py examples/stadium/demo.json --proof demo-proof.jpg
+```
+
+## Αρχική ροή εργασίας
+
 ```bash
 pip install pillow edge-tts pyworld     # + ffmpeg
 python3 build.py script.json reel.mp4

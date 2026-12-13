@@ -1,0 +1,254 @@
+{
+  "_example": "Ιστορικό δείγμα, Δεκέμβριος 2026. Αντικατάστησε όλα τα στοιχεία και τις εικόνες για νέο επεισόδιο.",
+  "layout": "stadium",
+  "date": "2026-12-12",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "ΝΤΕΡΜΠΙ ΛΕΜΕΣΟΥ",
+  "stadium": {
+    "header_tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "match_day": "ΚΥΡΙΑΚΗ  13 ΔΕΚΕΜΒΡΙΟΥ",
+    "ground": "ΣΤΑΔΙΟ ΑΛΦΑΜΕΓΑ",
+    "backdrop": "photos/limassol/crowd.jpg",
+    "venue": "ΚΥΡΙΑΚΗ  13/12    /    ΑΛΦΑΜΕΓΑ",
+    "time": "19:00",
+    "teams": [
+      {
+        "name": "ΑΠΟΛΛΩΝ",
+        "portrait_width": 3060,
+        "badge": "photos/limassol/home.png",
+        "color": "#186bfa",
+        "image": "photos/limassol/match.jpg",
+        "matte": "photos/limassol/apollon.png",
+        "focus": [
+          0.326,
+          0.214
+        ],
+        "mask_span": [
+          0.11,
+          0.501
+        ]
+      },
+      {
+        "name": "ΑΡΗΣ",
+        "portrait_width": 2800,
+        "badge": "photos/limassol/away.png",
+        "color": "#00a462",
+        "image": "photos/limassol/match.jpg",
+        "matte": "photos/limassol/aris.png",
+        "focus": [
+          0.672,
+          0.247
+        ],
+        "mask_span": [
+          0.499,
+          0.93
+        ]
+      }
+    ],
+    "music": false,
+    "effects": 0.48
+  },
+  "hook": {
+    "tag": "ΝΤΕΡΜΠΙ ΛΕΜΕΣΟΥ",
+    "headline": [
+      "4 ΓΚΟΛ",
+      "[ΧΩΡΙΣ ΝΙΚΗΤΗ!]"
+    ],
+    "image": "photos/limassol/match.jpg",
+    "voice": "Τέσσερα γκολ, κανένας νικητής!",
+    "punch_at": "κανένας"
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΑΠΟΛΛΩΝ",
+      "[ΑΡΗΣ]"
+    ],
+    "body": "ΚΥΡΙΑΚΗ 13/12  •  ΑΛΦΑΜΕΓΑ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "ΠΡΩΤΟΣ ΓΥΡΟΣ",
+      "headline": [
+        "ΑΡΗΣ – ΑΠΟΛΛΩΝ",
+        "[2 – 2]"
+      ],
+      "image": "photos/limassol/match.jpg",
+      "voice": "Στην πρεμιέρα ο Άρης προηγήθηκε δύο φορές. Τη δεύτερη, ο Απόλλωνας χρειάστηκε μόλις τρία λεπτά για το δύο δύο!",
+      "shots": [
+        {
+          "type": "replay",
+          "header_tag": "29 ΑΥΓ 2026",
+          "order": [
+            1,
+            0
+          ],
+          "goals": [
+            {
+              "minute": 12,
+              "player": "ΜΑΤΙΣΙΚ",
+              "team": 1,
+              "image": "photos/limassol/goal12.jpg",
+              "focus": [
+                0.53,
+                0.44
+              ]
+            },
+            {
+              "minute": 39,
+              "player": "ΡΟΝΤΡΙΓΚΕΣ",
+              "team": 0,
+              "image": "photos/limassol/goal39.jpg",
+              "focus": [
+                0.46,
+                0.44
+              ],
+              "at": "προηγήθηκε"
+            },
+            {
+              "minute": 66,
+              "player": "ΕΦΑΓΚΕ",
+              "team": 1,
+              "image": "photos/limassol/goal66.jpg",
+              "focus": [
+                0.64,
+                0.42
+              ],
+              "at": "φορές"
+            },
+            {
+              "minute": 69,
+              "player": "ΑΝΔΡΕΟΥ",
+              "team": 0,
+              "image": "photos/limassol/goal69.jpg",
+              "focus": [
+                0.522,
+                0.426
+              ],
+              "at": "μόλις"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+      "headline": [
+        "ΑΠΟΛΛΩΝ – ΑΡΗΣ",
+        "[ΚΥΡΙΑΚΗ 13/12]"
+      ],
+      "image": "photos/limassol/crowd.jpg",
+      "voice": "Την Κυριακή στις επτά, η Λεμεσός έχει ξανά ντέρμπι στο Αλφαμέγα!",
+      "shots": [
+        {
+          "type": "fixture",
+          "focus": [
+            0.49,
+            0.62
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΑΠΟΛΛΩΝ",
+      "headline": [
+        "ΗΤΤΑ ΜΕ 1–0",
+        "[ΑΠΟ ΤΗΝ ΑΕΛ]"
+      ],
+      "image": "photos/limassol/apollon-ael.jpg",
+      "voice": "Ο Απόλλωνας δεν βρήκε δίχτυα απέναντι στην ΑΕΛ. Τώρα πέφτει πάνω στον Άρη, που κρατάει το μηδέν εδώ και τρία ματς! Οι πράσινοι πάνε για πέμπτη σερί νίκη!",
+      "shots": [
+        {
+          "type": "photo",
+          "focus": [
+            0.276,
+            0.47
+          ]
+        },
+        {
+          "at": "Τώρα",
+          "type": "photo",
+          "image": "photos/limassol/zadro.jpg",
+          "focus": [
+            0.595,
+            0.455
+          ],
+          "tag": "ΑΡΗΣ  /  ΠΡΩΤΑΘΛΗΜΑ",
+          "headline": [
+            "3 ΣΕΡΙ ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΝΑ ΔΕΧΤΕΙ ΓΚΟΛ]"
+          ]
+        },
+        {
+          "at": "Οι πράσινοι",
+          "type": "photo",
+          "image": "photos/limassol/aris-run.jpg",
+          "focus": [
+            0.384,
+            0.665
+          ],
+          "tag": "ΑΡΗΣ",
+          "headline": [
+            "4 ΣΕΡΙ ΝΙΚΕΣ",
+            "[ΠΑΕΙ ΓΙΑ 5η!]"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΒΑΘΜΟΛΟΓΙΑ",
+      "headline": [
+        "22 Ο ΑΠΟΛΛΩΝΑΣ",
+        "[27 Ο ΑΡΗΣ]"
+      ],
+      "image": "photos/limassol/team.jpg",
+      "voice": "Πέντε βαθμοί τους χωρίζουν. Με άσο η διαφορά πέφτει στους δύο. Με διπλό ανοίγει στους οκτώ!",
+      "shots": [
+        {
+          "type": "table",
+          "title": "ΠΡΙΝ ΤΗ ΣΕΝΤΡΑ",
+          "points": [
+            22,
+            27
+          ]
+        },
+        {
+          "at": "Με άσο",
+          "type": "table",
+          "title": "ΜΕ ΑΣΟ",
+          "points": [
+            25,
+            27
+          ]
+        },
+        {
+          "at": "Με διπλό",
+          "type": "table",
+          "title": "ΜΕ ΔΙΠΛΟ",
+          "points": [
+            22,
+            30
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Γράψε μας το σκορ! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}

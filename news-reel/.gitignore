@@ -4,3 +4,11 @@ __pycache__/
 carousel/
 .cache/
 crests/
+voiceovers/
+*.wav
+*.mp3
+*.srt
+.env
+.env.*
+*-cover.jpg
+*-proof.jpg
