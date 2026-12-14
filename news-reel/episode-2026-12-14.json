@@ -1,0 +1,273 @@
+{
+  "layout": "stadium",
+  "date": "2026-12-14",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "14η ΑΓΩΝΙΣΤΙΚΗ   /   ΔΕΥΤΕΡΑ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/g14/h4-pafos-fans.jpg",
+    "venue": "ΤΡΙΤΗ 15/12   /   ΑΕΚ ΑΡΕΝΑ",
+    "time": "19:00",
+    "teams": [
+      {
+        "name": "ΠΑΦΟΣ",
+        "badge": "crests/pafos.png",
+        "color": "#3aa6e0"
+      },
+      {
+        "name": "ΚΑΡΜΙΩΤΙΣΣΑ",
+        "badge": "crests/karmiotissa.png",
+        "color": "#d71920"
+      }
+    ],
+    "next": [
+      {
+        "name": "ΟΜ. ΑΡΑΔΙΠΠΟΥ",
+        "badge": "crests/omonoia-ara.png",
+        "color": "#1b7a3b"
+      },
+      {
+        "name": "ΟΜΟΝΟΙΑ",
+        "badge": "crests/omonoia.png",
+        "color": "#0a8f3c"
+      }
+    ],
+    "cta": "ΑΥΡΙΟ",
+    "music": false,
+    "effects": 0.45
+  },
+  "hook": {
+    "tag": "ΠΑΦΟΣ  7 – 1  ΚΑΡΜΙΩΤΙΣΣΑ",
+    "headline": [
+      "ΕΦΤΑΡΑ",
+      "[Η ΠΑΦΟΣ!]"
+    ],
+    "image": "photos/g14/h1-pafos-goal.jpg",
+    "matte": "photos/g14/h1-pafos-goal-matte.png",
+    "mask_span": [
+      0.25,
+      0.56
+    ],
+    "focus": [
+      0.42,
+      0.3
+    ],
+    "portrait_width": 1700,
+    "background_text": "7–1",
+    "colors": [
+      "#3aa6e0",
+      "#d71920"
+    ],
+    "voice": "Εφτάρα η Πάφος, χατ τρικ ο Κορέια! Αύριο η Ομόνοια στο κυνήγι της κορυφής!",
+    "punch_at": "χατ τρικ"
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΠΑΦΟΣ – ΚΑΡΜΙΩΤΙΣΣΑ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "ΠΑΦΟΣ – ΚΑΡΜΙΩΤΙΣΣΑ",
+      "headline": [
+        "ΤΕΣΣΕΡΑ ΓΚΟΛ",
+        "[ΣΤΟ ΗΜΙΧΡΟΝΟ]"
+      ],
+      "image": "photos/g14/h2-pafos-karmiotissa.jpg",
+      "voice": "Τέσσερα γκολ η Πάφος μόνο στο πρώτο ημίχρονο! Ο Κορέια, στο εκατοστό του ματς με την ομάδα, έκανε χατ τρικ. Μέχρι απόψε δεν είχε ούτε ένα γκολ στο πρωτάθλημα.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g14/h2-pafos-karmiotissa.jpg",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "tag": "ΠΑΦΟΣ – ΚΑΡΜΙΩΤΙΣΣΑ",
+          "headline": [
+            "ΤΕΣΣΕΡΑ ΓΚΟΛ",
+            "[ΣΤΟ ΗΜΙΧΡΟΝΟ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Ο Κορέια",
+          "image": "photos/g14/h1-pafos-goal.jpg",
+          "focus": [
+            0.42,
+            0.32
+          ],
+          "tag": "22'  40'  57'  /  ΚΟΡΕΙΑ",
+          "headline": [
+            "ΧΑΤ ΤΡΙΚ",
+            "[ΣΤΟ 100ό ΜΑΤΣ]"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "79'  /  ΓΚΟΛΝΤΑΡ",
+      "headline": [
+        "ΑΝΑΠΟΔΟ",
+        "[ΨΑΛΙΔΑΚΙ]"
+      ],
+      "image": "photos/g14/h3-goldar.jpg",
+      "voice": "Το γκολ της βραδιάς όμως ήταν του Γκολντάρ, με ανάποδο ψαλιδάκι στο εβδομηκοστό ένατο λεπτό! Τελικό εφτά ένα, κι η Πάφος ανεβαίνει στους είκοσι έξι, όσους έχουν ΑΕΛ και Ομόνοια.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g14/h3-goldar.jpg",
+          "focus": [
+            0.38,
+            0.38
+          ],
+          "tag": "79'  /  ΓΚΟΛΝΤΑΡ",
+          "headline": [
+            "ΑΝΑΠΟΔΟ",
+            "[ΨΑΛΙΔΑΚΙ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Τελικό",
+          "image": "photos/g14/h4-pafos-fans.jpg",
+          "focus": [
+            0.4,
+            0.45
+          ],
+          "tag": "ΣΤΕΛΙΟΣ ΚΥΡΙΑΚΙΔΗΣ   /   ΤΕΛΙΚΟ",
+          "headline": [
+            "ΠΑΦΟΣ",
+            "[ΚΑΡΜΙΩΤΙΣΣΑ]"
+          ],
+          "panel": "result",
+          "score": [
+            7,
+            1
+          ],
+          "sub": "ΚΟΡΕΙΑ 3   /   ΚΙΝΑ 2   /   ΓΚΟΛΝΤΑΡ   /   ΜΑΜΑΝΤΟΦ",
+          "teams": [
+            {
+              "name": "ΠΑΦΟΣ",
+              "badge": "crests/pafos.png",
+              "color": "#3aa6e0"
+            },
+            {
+              "name": "ΚΑΡΜΙΩΤΙΣΣΑ",
+              "badge": "crests/karmiotissa.png",
+              "color": "#d71920"
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "ανεβαίνει",
+          "image": "photos/g14/h0-pafos-panigyrismos.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΠΑΦΟΣ   /   ΒΑΘΜΟΛΟΓΙΑ",
+          "headline": [
+            "26 ΒΑΘΜΟΙ",
+            "[ΜΕ ΑΕΛ, ΟΜΟΝΟΙΑ]"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΤΡΙΤΗ 19:00  /  ΑΕΚ ΑΡΕΝΑ",
+      "headline": [
+        "ΑΥΡΙΟ ΠΑΙΖΕΙ",
+        "[Η ΟΜΟΝΟΙΑ]"
+      ],
+      "image": "photos/g14/h5-omonoia.jpg",
+      "voice": "Αύριο στις επτά, η Ομόνοια πάει στην Ομόνοια Αραδίππου. Με νίκη, θα βρεθεί ένα βαθμό πίσω από ΑΠΟΕΛ, ΑΕΚ και Άρη.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g14/h5-omonoia.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "tag": "ΤΡΙΤΗ 19:00  /  ΑΕΚ ΑΡΕΝΑ",
+          "headline": [
+            "ΑΥΡΙΟ ΠΑΙΖΕΙ",
+            "[Η ΟΜΟΝΟΙΑ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "Με νίκη",
+          "image": "photos/g14/h5-omonoia.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "tag": "ΠΡΩΤΑΘΛΗΜΑ",
+          "headline": [
+            "ΟΜΟΝΟΙΑ",
+            "[ΚΑΙ ΚΟΡΥΦΗ]"
+          ],
+          "panel": "scenario",
+          "change_at": "θα βρεθεί",
+          "before": {
+            "tag": "ΒΑΘΜΟΛΟΓΙΑ  /  ΣΗΜΕΡΑ",
+            "title": "ΣΤΗΝ ΚΟΡΥΦΗ",
+            "sub": "ΣΤΟΥΣ 30 ΚΑΙ Ο ΑΡΗΣ"
+          },
+          "after": {
+            "tag": "ΣΕΝΑΡΙΟ  /  ΤΡΙΤΗ 15.12",
+            "title": "ΜΕ ΝΙΚΗ ΤΗΣ ΟΜΟΝΟΙΑΣ",
+            "sub": "ΕΝΑΣ ΒΑΘΜΟΣ ΑΠΟ ΤΗΝ ΚΟΡΥΦΗ"
+          },
+          "rows": [
+            {
+              "name": "ΑΠΟΕΛ",
+              "badge": "crests/apoel.png",
+              "color": "#165cfa",
+              "points": 30
+            },
+            {
+              "name": "ΑΕΚ",
+              "badge": "crests/AEK26_Logo_Color_.png",
+              "color": "#00a876",
+              "points": 30
+            },
+            {
+              "name": "ΟΜΟΝΟΙΑ",
+              "badge": "crests/omonoia.png",
+              "color": "#0a8f3c",
+              "points": 26,
+              "if_points": 29
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Γράψε στα σχόλια αν θα πλησιάσει η Ομόνοια! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}
