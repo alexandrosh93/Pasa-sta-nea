@@ -1,0 +1,249 @@
+{
+  "layout": "stadium",
+  "date": "2026-12-15",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "14η ΑΓΩΝΙΣΤΙΚΗ   /   ΤΡΙΤΗ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/g15/GM0_0018.jpg",
+    "venue": "ΤΡΙΤΗ 15/12   /   ΑΕΚ ΑΡΕΝΑ",
+    "time": "ΤΕΛΙΚΟ",
+    "teams": [
+      {
+        "name": "ΟΜ. ΑΡΑΔΙΠΠΟΥ",
+        "badge": "crests/omonoia-ara.png",
+        "color": "#1f4fbf"
+      },
+      {
+        "name": "ΟΜΟΝΟΙΑ",
+        "badge": "crests/omonoia.png",
+        "color": "#0a8f3c"
+      }
+    ],
+    "music": false,
+    "effects": 0.45
+  },
+  "hook": {
+    "tag": "ΟΜ. ΑΡΑΔΙΠΠΟΥ  2 – 2  ΟΜΟΝΟΙΑ",
+    "headline": [
+      "ΞΑΝΑ ΦΡΕΝΟ",
+      "[ΣΤΗΝ ΟΜΟΝΟΙΑ]"
+    ],
+    "image": "photos/g15/GM0_0413.jpg",
+    "matte": "photos/g15/GM0_0413-matte.png",
+    "focus": [
+      0.45,
+      0.3
+    ],
+    "portrait_width": 1600,
+    "background_text": "2–2",
+    "colors": [
+      "#1f4fbf",
+      "#0a8f3c"
+    ],
+    "voice": "Ξανά φρένο για την Ομόνοια! Δεύτερη φορά φέτος τη σταματά η Αραδίππου!",
+    "punch_at": "Δεύτερη φορά"
+  },
+  "intro": {
+    "tag": "14η ΑΓΩΝΙΣΤΙΚΗ",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΟΜ. ΑΡΑΔΙΠΠΟΥ – ΟΜΟΝΟΙΑ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "34'  /  ΑΥΤΟΓΚΟΛ",
+      "headline": [
+        "ΠΡΟΒΑΔΙΣΜΑ",
+        "[ΟΜΟΝΟΙΑΣ]"
+      ],
+      "image": "photos/g15/GM0_0426.jpg",
+      "voice": "Η Ομόνοια προηγήθηκε στο τριακοστό τέταρτο λεπτό, με αυτογκόλ μετά από σέντρα του Μαγιαμπέλα. Στο δεύτερο ημίχρονο όμως, η Αραδίππου γύρισε το ματς σε τρία λεπτά! Σκόραραν ο Ευριπίδου και ο Ντε Μάρκο.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g15/GM0_0426.jpg",
+          "focus": [
+            0.45,
+            0.55
+          ],
+          "tag": "34'  /  ΑΥΤΟΓΚΟΛ",
+          "headline": [
+            "ΠΡΟΒΑΔΙΣΜΑ",
+            "[ΟΜΟΝΟΙΑΣ]"
+          ],
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Στο δεύτερο",
+          "image": "photos/g15/GM0_0496.jpg",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "tag": "ΟΜ. ΑΡΑΔΙΠΠΟΥ   /   ΑΝΑΤΡΟΠΗ",
+          "headline": [
+            "ΔΥΟ ΓΚΟΛ",
+            "[ΣΕ ΤΡΙΑ ΛΕΠΤΑ]"
+          ],
+          "panel": "wide"
+        }
+      ]
+    },
+    {
+      "tag": "ΟΜΟΝΟΙΑ   /   ΦΙΝΑΛΕ",
+      "headline": [
+        "ΣΩΘΗΚΕ",
+        "[ΣΤΟ ΤΕΛΟΣ]"
+      ],
+      "image": "photos/g15/GM0_0018.jpg",
+      "voice": "Η Ομόνοια πίεσε, και λίγο πριν το τέλος ο Μπράουερς έβγαλε την πάσα στον Ντιονί για την ισοφάριση. Τελικό δύο δύο.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g15/GM0_0018.jpg",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "tag": "ΟΜΟΝΟΙΑ   /   ΦΙΝΑΛΕ",
+          "headline": [
+            "ΠΑΣΑ ΚΑΙ",
+            "[ΙΣΟΦΑΡΙΣΗ]"
+          ],
+          "panel": "through",
+          "players": [
+            "ΜΠΡΑΟΥΕΡΣ",
+            "ΝΤΙΟΝΙ"
+          ],
+          "change_at": "έβγαλε"
+        },
+        {
+          "type": "photo",
+          "at": "Τελικό",
+          "image": "photos/g15/GM0_0089.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΑΕΚ ΑΡΕΝΑ   /   ΤΕΛΙΚΟ",
+          "headline": [
+            "ΑΡΑΔΙΠΠΟΥ",
+            "[ΟΜΟΝΟΙΑ]"
+          ],
+          "panel": "result",
+          "score": [
+            2,
+            2
+          ],
+          "sub": "ΕΥΡΙΠΙΔΟΥ, ΝΤΕ ΜΑΡΚΟ   /   ΑΥΤ. 34', ΝΤΙΟΝΙ",
+          "teams": [
+            {
+              "name": "ΟΜ. ΑΡΑΔΙΠΠΟΥ",
+              "badge": "crests/omonoia-ara.png",
+              "color": "#1f4fbf"
+            },
+            {
+              "name": "ΟΜΟΝΟΙΑ",
+              "badge": "crests/omonoia.png",
+              "color": "#0a8f3c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΒΑΘΜΟΛΟΓΙΑ",
+      "headline": [
+        "ΤΡΕΙΣ ΠΙΣΩ",
+        "[ΑΠΟ ΤΗΝ ΚΟΡΥΦΗ]"
+      ],
+      "image": "photos/g15/GM0_0135.jpg",
+      "voice": "Η Ομόνοια ανεβαίνει στους είκοσι επτά, τρεις πίσω από ΑΠΟΕΛ, ΑΕΚ και Άρη. Με την Αραδίππου έχασε φέτος τέσσερις βαθμούς, μετά και το μηδέν μηδέν της πρεμιέρας.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g15/GM0_0135.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΒΑΘΜΟΛΟΓΙΑ",
+          "headline": [
+            "ΤΡΕΙΣ ΠΙΣΩ",
+            "[ΑΠΟ ΤΗΝ ΚΟΡΥΦΗ]"
+          ],
+          "panel": "scenario",
+          "change_at": "είκοσι επτά",
+          "before": {
+            "tag": "ΠΡΙΝ ΤΟ ΜΑΤΣ",
+            "title": "ΣΤΗΝ ΚΟΡΥΦΗ",
+            "sub": "ΣΤΟΥΣ 30 ΚΑΙ Ο ΑΡΗΣ"
+          },
+          "after": {
+            "tag": "ΜΕΤΑ ΤΟ 2-2",
+            "title": "ΣΤΗΝ ΚΟΡΥΦΗ",
+            "sub": "ΤΡΕΙΣ ΒΑΘΜΟΙ ΠΙΣΩ Η ΟΜΟΝΟΙΑ"
+          },
+          "rows": [
+            {
+              "name": "ΑΠΟΕΛ",
+              "badge": "crests/apoel.png",
+              "color": "#165cfa",
+              "points": 30
+            },
+            {
+              "name": "ΑΕΚ",
+              "badge": "crests/AEK26_Logo_Color_.png",
+              "color": "#00a876",
+              "points": 30
+            },
+            {
+              "name": "ΟΜΟΝΟΙΑ",
+              "badge": "crests/omonoia.png",
+              "color": "#0a8f3c",
+              "points": 26,
+              "if_points": 27
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "Με την Αραδίππου",
+          "image": "photos/g15/GM0_0046.jpg",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "tag": "0-0   /   2-2",
+          "headline": [
+            "4 ΧΑΜΕΝΟΙ",
+            "[ΒΑΘΜΟΙ]"
+          ],
+          "panel": "wide"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Γράψε στα σχόλια ποιος θα τελειώσει πρώτος! Κάνε φόλοου στο κουπονάκι ντοτ κομ για τη συνέχεια!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14,
+  "elevenlabs_format": "mp3_44100_128"
+}
