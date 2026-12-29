@@ -1,0 +1,246 @@
+{
+  "layout": "stadium",
+  "date": "2026-12-29",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "TOP 5   /   ΠΕΝΤΕ ΣΕΖΟΝ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/g29/alphamega-hook.jpg",
+    "teams": [
+      {
+        "name": "ΑΠΟΛΛΩΝΑΣ",
+        "badge": "crests/apollon.png",
+        "color": "#2578e9"
+      },
+      {
+        "name": "ΑΕΛ",
+        "badge": "crests/ael.png",
+        "color": "#ffcc00"
+      }
+    ],
+    "next": [
+      {
+        "name": "ΑΠΟΛΛΩΝΑΣ",
+        "badge": "crests/apollon.png",
+        "color": "#2578e9"
+      },
+      {
+        "name": "ΑΕΛ",
+        "badge": "crests/ael.png",
+        "color": "#ffcc00"
+      }
+    ],
+    "cta": "ΤΟ ΠΕΡΙΜΕΝΕΣ;",
+    "time": "23 – 20",
+    "venue": "ΜΑΤΣ ΤΙΜΩΡΙΑΣ ΧΩΡΙΣ ΚΟΣΜΟ",
+    "music": false,
+    "effects": 0.45
+  },
+  "hook": {
+    "tag": "ΚΕΚΛΕΙΣΜΕΝΩΝ   +   ΧΩΡΙΣ ΜΕΤΑΚΙΝΗΣΗ",
+    "headline": [
+      "TOP 5",
+      "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+    ],
+    "image": "photos/top5/empty.jpg",
+    "focus": [
+      0.35,
+      0.5
+    ],
+    "voice": "Άδειες κερκίδες! Μία ομάδα έχει είκοσι τρία ματς τιμωρίας χωρίς τον κόσμο της!",
+    "punch_at": "είκοσι"
+  },
+  "intro": {
+    "tag": "TOP 5",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΟΙ ΠΟΙΝΕΣ ΑΠΟ ΤΟ 2022",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "ΝΟΥΜΕΡΟ 5   /   ΝΕΑ ΣΑΛΑΜΙΝΑ",
+      "headline": [
+        "4 ΜΑΤΣ",
+        "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+      ],
+      "image": "photos/top5/nea-salamina-nea-salaminapoini-dyo-agonon-kekleismeno.jpg",
+      "voice": "Μετρήσαμε τις ποινές από το δύο χιλιάδες είκοσι δύο. Πέμπτη η Νέα Σαλαμίνα με τέσσερα ματς, όλα κεκλεισμένων. Ένα σκαλί πιο πάνω η Ανόρθωση με πέντε. Τα τέσσερα ήταν εκτός έδρας, χωρίς τους οπαδούς της.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/top5/nea-salamina-nea-salaminapoini-dyo-agonon-kekleismeno.jpg",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "tag": "ΝΟΥΜΕΡΟ 5   /   ΝΕΑ ΣΑΛΑΜΙΝΑ",
+          "headline": [
+            "4 ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/top5/anorthosi-fans.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΝΟΥΜΕΡΟ 4   /   ΑΝΟΡΘΩΣΗ",
+          "headline": [
+            "5 ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+          ],
+          "at": "Ένα σκαλί",
+          "panel": "wide"
+        }
+      ]
+    },
+    {
+      "tag": "ΝΟΥΜΕΡΟ 3   /   ΑΠΟΕΛ",
+      "headline": [
+        "11 ΜΑΤΣ",
+        "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+      ],
+      "image": "photos/top5/apoel-koreo.jpg",
+      "voice": "Τρίτος ο ΑΠΟΕΛ με έντεκα. Πέντε κεκλεισμένων, έξι με απαγόρευση μετακίνησης. Η Ομόνοια έμεινε εκτός πεντάδας, έχει μόλις δύο!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/top5/apoel-koreo.jpg",
+          "focus": [
+            0.55,
+            0.4
+          ],
+          "tag": "ΝΟΥΜΕΡΟ 3   /   ΑΠΟΕΛ",
+          "headline": [
+            "11 ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/top5/omonoia-petalo.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΕΚΤΟΣ ΠΕΝΤΑΔΑΣ   /   ΟΜΟΝΟΙΑ",
+          "headline": [
+            "ΜΟΛΙΣ 2",
+            "[ΜΑΤΣ]"
+          ],
+          "at": "Η Ομόνοια",
+          "panel": "wide"
+        }
+      ]
+    },
+    {
+      "tag": "ΝΟΥΜΕΡΟ 2   /   ΑΕΛ",
+      "headline": [
+        "20 ΜΑΤΣ",
+        "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+      ],
+      "image": "photos/e1-ael-koreo.jpg",
+      "voice": "Η κορυφή όμως είναι υπόθεση της Λεμεσού! Δεύτερη η ΑΕΛ με είκοσι, πρώτος ο Απόλλωνας με είκοσι τρία. Στα κεκλεισμένων ισοπαλία, από εννέα. Τη διαφορά την έκαναν οι μετακινήσεις που απαγορεύτηκαν!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/e1-ael-koreo.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΝΟΥΜΕΡΟ 2   /   ΑΕΛ",
+          "headline": [
+            "20 ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/g29/apollon-fans.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΝΟΥΜΕΡΟ 1   /   ΑΠΟΛΛΩΝΑΣ",
+          "headline": [
+            "23 ΜΑΤΣ",
+            "[ΧΩΡΙΣ ΚΟΣΜΟ]"
+          ],
+          "at": "πρώτος",
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "image": "photos/g29/apollon-fans.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΠΟΙΝΕΣ 2022 – 2026",
+          "headline": [
+            "ΧΩΡΙΣ ΚΟΣΜΟ",
+            ""
+          ],
+          "at": "Στα κεκλεισμένων",
+          "title": "ΧΩΡΙΣ ΚΟΣΜΟ",
+          "panel": "fixtures",
+          "rows": [
+            {
+              "date": "23",
+              "name": "1. ΑΠΟΛΛΩΝΑΣ",
+              "badge": "crests/apollon.png",
+              "note": "9 ΚΕΚΛΕΙΣΜΕΝΩΝ + 14 ΜΕΤΑΚΙΝΗΣΕΙΣ",
+              "hot": true
+            },
+            {
+              "date": "20",
+              "name": "2. ΑΕΛ",
+              "badge": "crests/ael.png",
+              "note": "9 ΚΕΚΛΕΙΣΜΕΝΩΝ + 11 ΜΕΤΑΚΙΝΗΣΕΙΣ"
+            },
+            {
+              "date": "11",
+              "name": "3. ΑΠΟΕΛ",
+              "badge": "crests/apoel.png",
+              "note": "5 ΚΕΚΛΕΙΣΜΕΝΩΝ + 6 ΜΕΤΑΚΙΝΗΣΕΙΣ"
+            },
+            {
+              "date": "5",
+              "name": "4. ΑΝΟΡΘΩΣΗ",
+              "badge": "crests/anorthosi.png",
+              "note": "1 ΚΕΚΛΕΙΣΜΕΝΩΝ + 4 ΜΕΤΑΚΙΝΗΣΕΙΣ"
+            },
+            {
+              "date": "4",
+              "name": "5. Ν. ΣΑΛΑΜΙΝΑ",
+              "badge": "crests/nea-salamina.png",
+              "note": "4 ΚΕΚΛΕΙΣΜΕΝΩΝ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Κάνε φόλοου στο κουπονάκι ντοτ κομ, για να μη χάνεις τίποτα!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14
+}
