@@ -93,7 +93,7 @@ def validate(cfg, parts):
             if panel:
                 if mode != "photo" or not style.get("bulletin"):
                     raise ValueError("Panels require type=photo and stadium.bulletin=true")
-                if panel not in {"wide", "result", "streak", "through", "scenario"}:
+                if panel not in {"wide", "result", "streak", "through", "scenario", "fixtures"}:
                     raise ValueError(f"Unknown bulletin panel: {panel}")
             if panel == "result":
                 pair(shot["teams"], "result.teams")
@@ -106,6 +106,8 @@ def validate(cfg, parts):
                 raise ValueError("A streak needs a positive count")
             if panel == "scenario" and (not shot.get("change_at") or len(shot["rows"]) not in (2, 3)):
                 raise ValueError("scenario needs change_at and 2 or 3 rows")
+            if panel == "fixtures" and not 1 <= len(shot["rows"]) <= 5:
+                raise ValueError("fixtures needs 1 to 5 rows")
 
 
 def storyboard(scene, parts, sound=None, proof=None):

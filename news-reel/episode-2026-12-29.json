@@ -1,0 +1,325 @@
+{
+  "layout": "stadium",
+  "date": "2026-12-29",
+  "engine": "elevenlabs",
+  "logo": "assets/logo.png",
+  "kicker": "ΟΙ ΠΟΙΝΕΣ   /   ΤΡΙΤΗ",
+  "stadium": {
+    "bulletin": true,
+    "backdrop": "photos/g29/alphamega.jpg",
+    "teams": [
+      {
+        "name": "ΑΠΟΛΛΩΝΑΣ",
+        "badge": "crests/apollon.png",
+        "color": "#2578e9"
+      },
+      {
+        "name": "ΟΜΟΝΟΙΑ",
+        "badge": "crests/omonoia.png",
+        "color": "#0a8f3c"
+      }
+    ],
+    "next": [
+      {
+        "name": "ΑΠΟΛΛΩΝΑΣ",
+        "badge": "crests/apollon.png",
+        "color": "#2578e9"
+      },
+      {
+        "name": "ΟΜΟΝΟΙΑ",
+        "badge": "crests/omonoia.png",
+        "color": "#0a8f3c"
+      }
+    ],
+    "cta": "ΕΙΝΑΙ ΛΥΣΗ ΤΑ ΚΕΚΛΕΙΣΜΕΝΩΝ;",
+    "time": "3/1   19:00",
+    "venue": "ΚΕΚΛΕΙΣΜΕΝΩΝ ΤΩΝ ΘΥΡΩΝ",
+    "music": false,
+    "effects": 0.45
+  },
+  "hook": {
+    "tag": "4 ΚΕΚΛΕΙΣΜΕΝΩΝ   /   6 ΜΕΤΑΚΙΝΗΣΕΙΣ",
+    "headline": [
+      "10 ΜΑΤΣ",
+      "[ΜΕ ΠΟΙΝΗ]"
+    ],
+    "image": "photos/g29/alphamega-hook.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "voice": "Δέκα ματς με ποινή για τους οπαδούς! Κεκλεισμένων και το Απόλλωνας Ομόνοια!",
+    "punch_at": "με ποινή"
+  },
+  "intro": {
+    "tag": "ΟΙ ΠΟΙΝΕΣ",
+    "headline": [
+      "ΠΑΣΑ",
+      "[ΣΤΑ ΝΕΑ]"
+    ],
+    "body": "ΑΠΟΛΛΩΝΑΣ, ΑΕΛ, ΑΠΟΕΛ",
+    "voice": "Πάσα στα νέα!"
+  },
+  "stories": [
+    {
+      "tag": "ΑΠΟΛΛΩΝΑΣ   /   ΠΟΙΝΗ 16/12",
+      "headline": [
+        "ΗΔΗ ΤΡΙΑ",
+        "[ΜΑΤΣ ΤΙΜΩΡΙΑΣ]"
+      ],
+      "image": "photos/g29/apollon-fans.jpg",
+      "voice": "Ο Απόλλωνας είχε ήδη τρία, από το ντέρμπι με την ΑΕΛ. Σήμερα πήρε άλλα δύο, για κροτίδες στο ματς με την Ανόρθωση. Έφτασε τα πέντε! Θα παίξει κεκλεισμένων με Ομόνοια και Κράσαβα.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g29/apollon-fans.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΑΠΟΛΛΩΝΑΣ   /   ΠΟΙΝΗ 16/12",
+          "headline": [
+            "ΗΔΗ ΤΡΙΑ",
+            "[ΜΑΤΣ ΤΙΜΩΡΙΑΣ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/g29/apollon-pap.jpg",
+          "focus": [
+            0.45,
+            0.45
+          ],
+          "tag": "ΑΠΟΛΛΩΝΑΣ   /   ΠΟΙΝΗ 29/12",
+          "headline": [
+            "ΑΛΛΑ ΔΥΟ",
+            "[ΑΠΟ ΣΗΜΕΡΑ]"
+          ],
+          "at": "Σήμερα",
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "Έφτασε",
+          "image": "photos/g29/apollon-pap.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΑΠΟΛΛΩΝΑΣ   /   ΠΟΙΝΕΣ",
+          "headline": [
+            "ΣΥΝΟΛΟ 5 ΜΑΤΣ",
+            ""
+          ],
+          "title": "ΣΥΝΟΛΟ 5 ΜΑΤΣ",
+          "panel": "fixtures",
+          "rows": [
+            {
+              "date": "03/01",
+              "name": "ΟΜΟΝΟΙΑ",
+              "badge": "crests/omonoia.png",
+              "note": "ΚΕΚΛΕΙΣΜΕΝΩΝ ΤΩΝ ΘΥΡΩΝ",
+              "hot": true
+            },
+            {
+              "date": "09/01",
+              "name": "ΑΠΟΕΛ",
+              "badge": "crests/apoel.png",
+              "note": "ΕΚΤΟΣ ΕΔΡΑΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            },
+            {
+              "date": "14/01",
+              "name": "KRASAVA",
+              "badge": "crests/89%20%281%29%20%282%29.png",
+              "note": "ΚΕΚΛΕΙΣΜΕΝΩΝ ΤΩΝ ΘΥΡΩΝ",
+              "hot": true
+            },
+            {
+              "date": "18/01",
+              "name": "Ν. ΣΑΛΑΜΙΝΑ",
+              "badge": "crests/nea-salamina.png",
+              "note": "ΕΚΤΟΣ ΕΔΡΑΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            },
+            {
+              "date": "27/01",
+              "name": "ΚΑΡΜΙΩΤΙΣΣΑ",
+              "badge": "crests/karmiotissa.png",
+              "note": "ΚΥΠΕΛΛΟ ΕΚΤΟΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΑΕΛ   /   ΣΕΠΤΕΜΒΡΗΣ",
+      "headline": [
+        "ΜΙΑ ΑΠΑΓΟΡΕΥΣΗ",
+        "[ΜΕΤΑΚΙΝΗΣΗΣ]"
+      ],
+      "image": "photos/e1-ael-koreo.jpg",
+      "voice": "Η ΑΕΛ είχε μία απαγόρευση μετακίνησης τον Σεπτέμβρη. Τώρα παίρνει τρία ματς, για τα επεισόδια στο ντέρμπι με τον ΑΠΟΕΛ. Πρώτο, το κεκλεισμένων με την Πάφο.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/e1-ael-koreo.jpg",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "tag": "ΑΕΛ   /   ΣΕΠΤΕΜΒΡΗΣ",
+          "headline": [
+            "ΜΙΑ ΑΠΑΓΟΡΕΥΣΗ",
+            "[ΜΕΤΑΚΙΝΗΣΗΣ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "image": "photos/g29/ael-apoel.jpg",
+          "focus": [
+            0.42,
+            0.4
+          ],
+          "tag": "ΑΕΛ – ΑΠΟΕΛ   /   20/12",
+          "headline": [
+            "ΤΡΙΑ ΜΑΤΣ",
+            "[ΓΙΑ ΤΗΝ ΑΕΛ]"
+          ],
+          "at": "Τώρα",
+          "panel": "wide"
+        },
+        {
+          "type": "photo",
+          "at": "στο ντέρμπι",
+          "image": "photos/g29/ael-apoel.jpg",
+          "focus": [
+            0.42,
+            0.4
+          ],
+          "tag": "ΑΕΛ   /   ΠΟΙΝΕΣ 29/12",
+          "headline": [
+            "ΤΡΙΑ ΜΑΤΣ",
+            ""
+          ],
+          "title": "ΤΡΙΑ ΜΑΤΣ",
+          "panel": "fixtures",
+          "rows": [
+            {
+              "date": "08/01",
+              "name": "ΠΑΦΟΣ",
+              "badge": "crests/pafos.png",
+              "note": "ΚΕΚΛΕΙΣΜΕΝΩΝ ΤΩΝ ΘΥΡΩΝ",
+              "hot": true
+            },
+            {
+              "date": "12/01",
+              "name": "ΟΜΟΝΟΙΑ 29Μ",
+              "badge": "crests/omonoia29m.png",
+              "note": "ΕΚΤΟΣ ΕΔΡΑΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            },
+            {
+              "date": "24/01",
+              "name": "ΑΡΗΣ",
+              "badge": "crests/aris.png",
+              "note": "ΕΚΤΟΣ ΕΔΡΑΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΑΠΟΕΛ   /   26/10 ΚΑΙ 29/12",
+      "headline": [
+        "ΔΕΥΤΕΡΟ",
+        "[ΚΕΚΛΕΙΣΜΕΝΩΝ]"
+      ],
+      "image": "photos/g29/apoel-fans.jpg",
+      "voice": "Για τον ΑΠΟΕΛ είναι το δεύτερο κεκλεισμένων φέτος, μετά από εκείνο του Οκτώβρη. Αναμένεται το Σάββατο, στο ντέρμπι με την Ανόρθωση!",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g29/apoel-fans.jpg",
+          "focus": [
+            0.43,
+            0.5
+          ],
+          "tag": "ΑΠΟΕΛ   /   26/10 ΚΑΙ 29/12",
+          "headline": [
+            "ΔΕΥΤΕΡΟ",
+            "[ΚΕΚΛΕΙΣΜΕΝΩΝ]"
+          ]
+        },
+        {
+          "type": "photo",
+          "at": "Αναμένεται",
+          "image": "photos/g29/apoel-anorthosi.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "tag": "ΑΠΟΕΛ   /   ΑΝΑΜΕΝΟΝΤΑΙ",
+          "headline": [
+            "ΔΥΟ ΜΑΤΣ",
+            ""
+          ],
+          "title": "ΔΥΟ ΜΑΤΣ",
+          "panel": "fixtures",
+          "rows": [
+            {
+              "date": "02/01",
+              "name": "ΑΝΟΡΘΩΣΗ",
+              "badge": "crests/anorthosi.png",
+              "note": "ΚΕΚΛΕΙΣΜΕΝΩΝ ΤΩΝ ΘΥΡΩΝ",
+              "hot": true
+            },
+            {
+              "date": "13/01",
+              "name": "Ν. ΣΑΛΑΜΙΝΑ",
+              "badge": "crests/nea-salamina.png",
+              "note": "ΕΚΤΟΣ ΕΔΡΑΣ, ΧΩΡΙΣ ΟΠΑΔΟΥΣ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "ΑΝΟΡΘΩΣΗ   /   ΕΦΕΣΗ 5/10",
+      "headline": [
+        "Η ΠΟΙΝΗ",
+        "[ΑΚΥΡΩΘΗΚΕ]"
+      ],
+      "image": "photos/g13/anorthosi-goal.jpg",
+      "voice": "Η Ανόρθωση τη γλίτωσε. Τιμωρήθηκε τον Σεπτέμβρη, όμως κέρδισε την έφεση.",
+      "shots": [
+        {
+          "type": "photo",
+          "image": "photos/g13/anorthosi-goal.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "tag": "ΑΝΟΡΘΩΣΗ   /   ΕΦΕΣΗ 5/10",
+          "headline": [
+            "Η ΠΟΙΝΗ",
+            "[ΑΚΥΡΩΘΗΚΕ]"
+          ],
+          "panel": "wide"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "voice": "Κάνε φόλοου στο κουπονάκι ντοτ κομ, για να μη χάνεις τίποτα!"
+  },
+  "follow": {
+    "enabled": true,
+    "y": 1230
+  },
+  "elevenlabs_voice": "ph7fdc8fp13C4spMbl27",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_settings": {
+    "stability": 0.53,
+    "similarity_boost": 0.74
+  },
+  "elevenlabs_one_take": true,
+  "elevenlabs_loudness": -14
+}

@@ -19,6 +19,7 @@ from stadium import (
     crop,
     ease,
     label,
+    lettering,
     motion_lines,
     photo_path,
     place,
@@ -88,6 +89,8 @@ class Results(Stadium):
             self.streak(frame, shot, t)
         elif panel == "scenario":
             self.scenario(frame, shot, t)
+        elif panel == "fixtures":
+            self.fixtures(frame, shot, t)
         elif panel == "wide":
             # Keep both shirts visible with their names above the title.
             frame.paste(INK, (0, 0, W, H))
@@ -208,6 +211,39 @@ class Results(Stadium):
             color = VOLT if changed and phase >= 0.5 else WHITE
             label(frame, str(value), x + 846, y, 120, color, 212, scale)
         label(frame, state["sub"], 540, 1370, 51, VOLT, 832, face=base.F_BOLD)
+
+    def fixtures(self, frame, shot, t):
+        """Upcoming matches with a date and a note, e.g. bans or a schedule. hot=true highlights a row."""
+        rows = shot["rows"]
+        frame.alpha_composite(Image.new("RGBA", (W, H), (6, 11, 21, 150)))
+        motion_lines(frame, t, 92, 32)
+        place(frame, ribbon(shot["tag"]), 540, 312)
+        label(frame, shot["title"], 540, 452, 122, WHITE, 907, 1 + 0.1 * (1 - ease(t / 0.25)))
+        step = min(196, 830 // len(rows))
+        half = step // 2 - 9
+        first = 975 - step * (len(rows) - 1) // 2
+        d = ImageDraw.Draw(frame)
+        for i, row in enumerate(rows):
+            x = round((1 - ease((t - 0.1 * i) / 0.34)) * 1110)
+            y = first + step * i
+            accent = VOLT if row.get("hot") else GRAY
+            lean = round(half * 0.36)
+            d.polygon(
+                [(82 + lean + x, y - half), (1014 + x, y - half), (1014 - lean + x, y + half), (82 + x, y + half)],
+                DARK,
+            )
+            d.polygon(
+                [(82 + lean + x, y - half), (108 + lean + x, y - half), (108 + x, y + half), (82 + x, y + half)],
+                accent,
+            )
+            label(frame, row["date"], 233 + x, y, 62, accent if row.get("hot") else WHITE, 175)
+            badge(frame, row, 402 + x, y, half * 1.45)
+            for text, dy, h, color, face in (
+                (row["name"], -23, 58, WHITE, base.F_BLACK_I),
+                (row["note"], 38, 31, accent, base.F_BOLD),
+            ):
+                line = lettering(text, h, color, 480, face)
+                place(frame, line, 494 + line.width // 2 + x, y + dy)
 
     def recap(self, frame, t, follow):
         if not self.next:
