@@ -291,6 +291,31 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
         ImageDraw.Draw(im).text((cx, cy), value, font=f, fill=B.WHITE, anchor="mm", stroke_width=3, stroke_fill=B.INK)
         return im
 
+    def fixtures_card(fx, width=928):
+        """List of upcoming matches (penalties, programme): returns (title bar, [row images]). Rows: {date, team, logo, chip, hot}.
+        hot=true -> yellow chip, otherwise a light one."""
+        title = bar_img(fx["title"], font(B.F_XB_I, 40), B.GREEN, skew=16, padx=24, hpad=1.4)
+        rows, h, sk = [], 88, 20
+        for r in fx["rows"]:
+            im = Image.new("RGBA", (width + 30, h + 26), (0, 0, 0, 0))
+            sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(sh).polygon([(sk + 6, 12), (width + 6, 12), (width - sk + 6, h + 12), (6, h + 12)], fill=(0, 0, 0, 160))
+            im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+            d = ImageDraw.Draw(im); hot = r.get("hot")
+            d.polygon([(sk, 0), (width, 0), (width - sk, h), (0, h)], fill=(8, 22, 28, 240))
+            d.polygon([(sk, 0), (sk + 12, 0), (12, h), (0, h)], fill=(B.YELLOW if hot else B.GREEN) + (255,))
+            d.text((44, h / 2 + 2), r["date"], font=font(B.F_BLACK_I, 50), fill=B.YELLOW if hot else B.WHITE, anchor="lm")
+            c = B.crest_img(r["logo"], 62); im.alpha_composite(c, (int(212 - c.width / 2), int(h / 2 - c.height / 2)))
+            cf = font(B.F_XB_I, 30); cw = int(_m.textlength(r["chip"], font=cf)) + 44
+            x1 = width - 32; x0 = x1 - cw
+            d.polygon([(x0 + 10, 18), (x1, 18), (x1 - 10, h - 18), (x0, h - 18)], fill=(B.YELLOW if hot else (214, 226, 230)) + (255,))
+            d.text(((x0 + x1) / 2, h / 2 + 1), r["chip"], font=cf, fill=B.INK, anchor="mm")
+            nf = font(B.F_BLACK_I, 50)
+            while nf.size > 30 and _m.textlength(r["team"], font=nf) > x0 - 22 - 262: nf = font(B.F_BLACK_I, nf.size - 2)
+            d.text((262, h / 2 + 2), r["team"], font=nf, fill=B.WHITE, anchor="lm")
+            rows.append(im)
+        return title, rows
+
     def shine(card, u):
         """Light sweep across a pop-up card (u: 0..1)."""
         if not 0 < u < 1: return card
@@ -374,9 +399,13 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
         if s.get("quote"):
             q = s["quote"]; tq = word_time(words, q["at"]) if q.get("at") else 0.3
             if tq is not None: qt = dict(t=tq, card=quote_card(q), hold=float(q.get("hold", 6.0)))
+        fx = None
+        if s.get("fixtures"):
+            tf = word_time(words, s["fixtures"]["at"])
+            if tf is not None: fx = dict(t=tf, card=fixtures_card(s["fixtures"]))
         hits = [tw for tw in (word_time(words, k) for k in s.get("punch_at", [])) if tw is not None]
-        punch = [(ts, False) for ts, _ in imgs[1:]] + ([(st["t"], True)] if st else []) + [(tw, True) for tw in hits] + ([(qt["t"], True)] if qt else [])
-        return dict(imgs=imgs, layer=layer, stat=st, punch=punch, hits=hits, quote=qt)
+        punch = [(ts, False) for ts, _ in imgs[1:]] + ([(st["t"], True)] if st else []) + [(tw, True) for tw in hits] + ([(qt["t"], True)] if qt else []) + ([(fx["t"], True)] if fx else [])
+        return dict(fixtures=fx, imgs=imgs, layer=layer, stat=st, punch=punch, hits=hits, quote=qt)
 
     def stat_frames(st):
         m = re.match(r"([\d.]+)(.*)", st["value"])
@@ -410,6 +439,20 @@ def render(B, cfg, segments, audio, FT, video, rnd, intro_video, intro_start, ou
             if fl > 0: ph.alpha_composite(Image.new("RGBA", (W, PHP), (255, 255, 255, int(255 * fl))))
             ph.alpha_composite(overlay)
             img.alpha_composite(ph, (0, PY))
+        fx = P.get("fixtures")
+        if fx and t >= fx["t"]:                                  # match list: dim the photo, rows slide in one by one and stay
+            u = t - fx["t"]; title, rows = fx["card"]
+            img.alpha_composite(Image.new("RGBA", (W, PHP), (4, 12, 16, int(120 * _clamp(u / 0.3)))), (0, PY))
+            y = PY + 118                                          # clear of the "ΕΠΟΜΕΝΟ" chip
+            r = B.ease_out_back(u / 0.36, 1.4)
+            B.place(img, title, MX - 10 + title.width / 2 - (1 - r) * title.width, y + title.height / 2, 1.0, min(1.0, u / 0.1))
+            y += title.height - 20
+            for i, im in enumerate(rows):
+                v = u - 0.16 - 0.16 * i
+                if v > 0:
+                    dx = (1 - B.ease_out_back(v / 0.42, 1.3)) * im.width * 0.8
+                    B.place(img, shine(im, (v - 0.4) / 0.5), MX - 10 + im.width / 2 + dx, y + im.height / 2, 1.0, min(1.0, v / 0.12))
+                y += 98
         draw_banner(img, P["layer"], MX - 10, CAP_Y - 70, bu)
         st = P["stat"]
         if st and st["t"] <= t < st["t"] + st.get("hold", 3.0):
